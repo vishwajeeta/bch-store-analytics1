@@ -1,0 +1,14 @@
+{
+  "file": "walk.mp4",
+  "frames": 320,
+  "fps": 12,
+  "width": 640,
+  "height": 360,
+  "line_y": 0.5,
+  "in_dir": "down",
+  "expected": {
+    "in": 3,
+    "out": 1
+  },
+  "note": "counted by construction: each walker crosses line_y exactly once"
+}

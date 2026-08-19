@@ -1,0 +1,19 @@
+node_modules
+.next
+.env
+.env.local
+.vercel
+*.pt
+agent/buffer.db
+agent/.venv
+__pycache__
+.env*
+
+# tooling artifacts (Neon marketplace installer)
+.agents/
+.claude/
+skills-lock.json
+
+# store test artefacts (regenerate with make_test_clip.py / storetest.py)
+agent/storetest-out/
+agent/*.mp4

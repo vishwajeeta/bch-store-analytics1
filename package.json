@@ -1,0 +1,16 @@
+{
+  "name": "bch-store-analytics",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "next": "^16.2.11",
+    "pg": "^8.23.0",
+    "react": "19.0.0",
+    "react-dom": "19.0.0"
+  }
+}
